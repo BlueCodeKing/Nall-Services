@@ -3,5 +3,5 @@ function openMenu() {
 }
 
 function closeMenu() {
-    
+    document.getElementById("navigation").style.right = "-100%";
 }

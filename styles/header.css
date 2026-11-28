@@ -1,3 +1,5 @@
+/* HEADER */
+
 header {
     height: 80px;
     width: 100%;
@@ -5,11 +7,15 @@ header {
     border-bottom: solid 2px #004292;
 }
 
+/* LOGO */
+
 header a img {
     height: 70px;
     margin: 5px 0 0 0;
     width: auto;
 }
+
+/* LINKS */
 
 header ul {
     display: none;
@@ -42,6 +48,8 @@ header ul a:hover, header ul a.active {
     border-color: darkred;
 }
 
+/* HAMBURGER MENU */
+
 header div.hamburgerMenu {
     display: flex;
     height: 30px;
@@ -60,12 +68,16 @@ header div.hamburgerMenu div {
     border-radius: 3px;
 }
 
+/* THE BLUE PART */
+
 div div.bluePart {
     background-color: #004292;
     padding-bottom: 2px;
     color: white;
     text-align: center;
 }
+
+/* NAVIGATION */
 
 nav {
     position: fixed;
@@ -77,23 +89,42 @@ nav {
     transition: .35s;
 }
 
-nav div.close {
+/* CLOSE BUTTON */
 
+nav div.close {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 35px;
+    height: 35px;
+    justify-content: center;
 }
 
 nav div.close div {
-
+    position: absolute;
+    top: calc(50% - 3px);
+    left: calc((100% - 40px) / 2);
+    height: 6px;
+    border-radius: 3px;
+    width: 40px;
+    background-color: white;
 }
 
 nav div.close div:first-child {
-    
+    transform-origin: center;
+    transform: rotatez(45deg);
 }
 
 nav div.close div:last-child {
-    
+    transform-origin: center;
+    transform: rotatez(-45deg);
 }
 
 @media (min-width: 500px) {
+
+    /* THE BLUE PART */
 
     div div.bluePart {
         border-radius: 0 0 22px 0;
@@ -106,9 +137,13 @@ nav div.close div:last-child {
 
 @media (min-width: 940px) {
 
+    /* LINKS */   
+
     header ul {
         display: flex;
     }
+
+    /* HAMBURGER */
 
     header div.hamburgerMenu {
         display: none;
